@@ -1,0 +1,1113 @@
+.
+├── app
+│   ├── build
+│   │   ├── generated
+│   │   │   ├── ap_generated_sources
+│   │   │   │   └── debug
+│   │   │   │       └── out
+│   │   │   ├── data_binding_base_class_source_out
+│   │   │   │   └── debug
+│   │   │   │       └── out
+│   │   │   │           └── com
+│   │   │   │               └── example
+│   │   │   │                   └── algertourist
+│   │   │   │                       └── databinding
+│   │   │   │                           ├── ActivityLocationDetailBinding.java
+│   │   │   │                           ├── ActivityMainBinding.java
+│   │   │   │                           ├── FragmentDiscoverBinding.java
+│   │   │   │                           ├── FragmentMapBinding.java
+│   │   │   │                           ├── FragmentRideBinding.java
+│   │   │   │                           ├── ItemDriverCardBinding.java
+│   │   │   │                           └── ItemLocationCardBinding.java
+│   │   │   ├── res
+│   │   │   │   ├── pngs
+│   │   │   │   │   └── debug
+│   │   │   │   └── resValues
+│   │   │   │       └── debug
+│   │   │   └── source
+│   │   │       └── buildConfig
+│   │   │           └── debug
+│   │   │               └── com
+│   │   │                   └── example
+│   │   │                       └── algertourist
+│   │   │                           └── BuildConfig.java
+│   │   ├── intermediates
+│   │   │   ├── aar_metadata_check
+│   │   │   │   └── debug
+│   │   │   │       └── checkDebugAarMetadata
+│   │   │   ├── annotation_processor_list
+│   │   │   │   └── debug
+│   │   │   │       └── javaPreCompileDebug
+│   │   │   │           └── annotationProcessors.json
+│   │   │   ├── apk
+│   │   │   │   └── debug
+│   │   │   │       ├── app-debug.apk
+│   │   │   │       └── output-metadata.json
+│   │   │   ├── apk_ide_redirect_file
+│   │   │   │   └── debug
+│   │   │   │       └── createDebugApkListingFileRedirect
+│   │   │   │           └── redirect.txt
+│   │   │   ├── app_metadata
+│   │   │   │   └── debug
+│   │   │   │       └── writeDebugAppMetadata
+│   │   │   │           └── app-metadata.properties
+│   │   │   ├── assets
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugAssets
+│   │   │   ├── compatible_screen_manifest
+│   │   │   │   └── debug
+│   │   │   │       └── createDebugCompatibleScreenManifests
+│   │   │   │           └── output-metadata.json
+│   │   │   ├── compile_and_runtime_not_namespaced_r_class_jar
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugResources
+│   │   │   │           └── R.jar
+│   │   │   ├── compressed_assets
+│   │   │   │   └── debug
+│   │   │   │       └── compressDebugAssets
+│   │   │   │           └── out
+│   │   │   ├── data_binding_base_class_log_artifact
+│   │   │   │   └── debug
+│   │   │   │       └── dataBindingGenBaseClassesDebug
+│   │   │   │           └── out
+│   │   │   │               └── com.example.algertourist-binding_classes.json
+│   │   │   ├── data_binding_dependency_artifacts
+│   │   │   │   └── debug
+│   │   │   │       └── dataBindingMergeDependencyArtifactsDebug
+│   │   │   ├── data_binding_layout_info_type_merge
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugResources
+│   │   │   │           └── out
+│   │   │   │               ├── activity_location_detail-layout.xml
+│   │   │   │               ├── activity_main-layout.xml
+│   │   │   │               ├── fragment_discover-layout.xml
+│   │   │   │               ├── fragment_map-layout.xml
+│   │   │   │               ├── fragment_ride-layout.xml
+│   │   │   │               ├── item_driver_card-layout.xml
+│   │   │   │               └── item_location_card-layout.xml
+│   │   │   ├── data_binding_layout_info_type_package
+│   │   │   │   └── debug
+│   │   │   │       └── packageDebugResources
+│   │   │   │           └── out
+│   │   │   │               ├── activity_location_detail-layout.xml
+│   │   │   │               ├── activity_main-layout.xml
+│   │   │   │               ├── fragment_discover-layout.xml
+│   │   │   │               ├── fragment_map-layout.xml
+│   │   │   │               ├── fragment_ride-layout.xml
+│   │   │   │               ├── item_driver_card-layout.xml
+│   │   │   │               └── item_location_card-layout.xml
+│   │   │   ├── desugar_graph
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   │               ├── currentProject
+│   │   │   │               │   ├── dirs_bucket_0
+│   │   │   │               │   │   └── graph.bin
+│   │   │   │               │   ├── dirs_bucket_1
+│   │   │   │               │   │   └── graph.bin
+│   │   │   │               │   ├── jar_7e8ac7a2a5686910226d3f90f9260e515aa42b94ed7dd834e32f8e5892121465_bucket_0
+│   │   │   │               │   │   └── graph.bin
+│   │   │   │               │   └── jar_7e8ac7a2a5686910226d3f90f9260e515aa42b94ed7dd834e32f8e5892121465_bucket_1
+│   │   │   │               │       └── graph.bin
+│   │   │   │               ├── externalLibs
+│   │   │   │               ├── mixedScopes
+│   │   │   │               └── otherProjects
+│   │   │   ├── dex
+│   │   │   │   └── debug
+│   │   │   │       ├── mergeExtDexDebug
+│   │   │   │       │   ├── classes2.dex
+│   │   │   │       │   ├── classes3.dex
+│   │   │   │       │   └── classes.dex
+│   │   │   │       ├── mergeLibDexDebug
+│   │   │   │       │   ├── 0
+│   │   │   │       │   ├── 1
+│   │   │   │       │   ├── 10
+│   │   │   │       │   ├── 11
+│   │   │   │       │   ├── 12
+│   │   │   │       │   ├── 13
+│   │   │   │       │   ├── 14
+│   │   │   │       │   ├── 15
+│   │   │   │       │   ├── 2
+│   │   │   │       │   ├── 3
+│   │   │   │       │   ├── 4
+│   │   │   │       │   ├── 5
+│   │   │   │       │   ├── 6
+│   │   │   │       │   ├── 7
+│   │   │   │       │   ├── 8
+│   │   │   │       │   └── 9
+│   │   │   │       └── mergeProjectDexDebug
+│   │   │   │           ├── 0
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 1
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 10
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 11
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 12
+│   │   │   │           ├── 13
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 14
+│   │   │   │           ├── 15
+│   │   │   │           ├── 2
+│   │   │   │           ├── 3
+│   │   │   │           ├── 4
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 5
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 6
+│   │   │   │           │   └── classes.dex
+│   │   │   │           ├── 7
+│   │   │   │           ├── 8
+│   │   │   │           └── 9
+│   │   │   ├── dex_archive_input_jar_hashes
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── dex_number_of_buckets_file
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── duplicate_classes_check
+│   │   │   │   └── debug
+│   │   │   │       └── checkDebugDuplicateClasses
+│   │   │   ├── external_file_lib_dex_archives
+│   │   │   │   └── debug
+│   │   │   │       └── desugarDebugFileDependencies
+│   │   │   ├── external_libs_dex_archive
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── external_libs_dex_archive_with_artifact_transforms
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── global_synthetics_dex
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugGlobalSynthetics
+│   │   │   ├── global_synthetics_external_lib
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── global_synthetics_external_libs_artifact_transform
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── global_synthetics_file_lib
+│   │   │   │   └── debug
+│   │   │   │       └── desugarDebugFileDependencies
+│   │   │   ├── global_synthetics_mixed_scope
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── global_synthetics_project
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── global_synthetics_subproject
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── incremental
+│   │   │   │   ├── dataBindingGenBaseClassesDebug
+│   │   │   │   │   └── base_builder_log.json
+│   │   │   │   ├── debug
+│   │   │   │   │   ├── mergeDebugResources
+│   │   │   │   │   │   ├── compile-file-map.properties
+│   │   │   │   │   │   ├── merged.dir
+│   │   │   │   │   │   ├── merger.xml
+│   │   │   │   │   │   └── stripped.dir
+│   │   │   │   │   │       └── layout
+│   │   │   │   │   │           └── item_location_card.xml
+│   │   │   │   │   └── packageDebugResources
+│   │   │   │   │       ├── compile-file-map.properties
+│   │   │   │   │       ├── merged.dir
+│   │   │   │   │       ├── merger.xml
+│   │   │   │   │       └── stripped.dir
+│   │   │   │   │           └── layout
+│   │   │   │   │               └── item_location_card.xml
+│   │   │   │   ├── debug-mergeJavaRes
+│   │   │   │   │   ├── merge-state
+│   │   │   │   │   └── zip-cache
+│   │   │   │   │       ├── 0L7zIcldjT5guFejYEalh4ETqDA=
+│   │   │   │   │       ├── 0LBMd3zFNittDGjDUQATeln5t_M=
+│   │   │   │   │       ├── 0VBfdHkvAx1jNHKGlrbcnDzHRqY=
+│   │   │   │   │       ├── 1AfHC_LiUcY+dNQAsBu+LUOsrXg=
+│   │   │   │   │       ├── 2xD1zwMCeBw9cco5HYvfVyuaSDw=
+│   │   │   │   │       ├── 3mA0OrBVBrDP6w+i_mxdRrwcdXw=
+│   │   │   │   │       ├── 4klekPiF1XaVr+4Awmnd9eiOEVA=
+│   │   │   │   │       ├── 56Jqn2LHDNChcH1xg63EI5VvVHk=
+│   │   │   │   │       ├── 5i1zhfu_0z6Pnrf5B4QoAy75ptE=
+│   │   │   │   │       ├── 5PEtXhPwoMXa9vQ8QKBoug+yY6I=
+│   │   │   │   │       ├── 6n6r4qitMmlTywVK7Ay0t1rqbAs=
+│   │   │   │   │       ├── 79R1WQ4e+qAgKd4zwUyFxHFUn2k=
+│   │   │   │   │       ├── 7cM3V9tz3zjENAdGyEsyAOodoEY=
+│   │   │   │   │       ├── 7e3h0NLYRVQbw3QEeDnCvnQk5dY=
+│   │   │   │   │       ├── 8K08i0lh3NqgOhACA9D8tIWsdf8=
+│   │   │   │   │       ├── 8+pmQWuIXIG3kyLGS52Fx2fAaes=
+│   │   │   │   │       ├── 8UOlZ2fsAxWohnbRNtvBxmX++MI=
+│   │   │   │   │       ├── 93IRG0vXzaEEXr5SCXCzdwKzNdE=
+│   │   │   │   │       ├── 9p0qKPgn4sYdfdmeZ4vJRWUr_kk=
+│   │   │   │   │       ├── 9QIGUuOe5Cd6QB6SzGnUoAGmHAg=
+│   │   │   │   │       ├── 9vXydSloIll0CU8pGMqlyX7CiLg=
+│   │   │   │   │       ├── 9ZkxQUqBMk_1fC3ptMSC5kZ2rhI=
+│   │   │   │   │       ├── agPDFztPUMO3XTtZaVieahDJ1do=
+│   │   │   │   │       ├── aOUcRbFsJBXQ2i_QmSCzfMBQ5ag=
+│   │   │   │   │       ├── BfX56g3yADdmnpJE_MA0uTOGl0Q=
+│   │   │   │   │       ├── B+HbzUU8CqEZ46IKWMxFv+AJYYg=
+│   │   │   │   │       ├── c45kybEZ9ARGAUo80bjC1pKz5F0=
+│   │   │   │   │       ├── cClxAgGGDZQ278iM8aXca9QTMiI=
+│   │   │   │   │       ├── cJUAErOX0Tr+_SFaLKToR71DuZQ=
+│   │   │   │   │       ├── cK2MwpzVbgDgfJoxKM1FdPBM+zs=
+│   │   │   │   │       ├── cQ8CFoN347AenU078WJVIcAtgH0=
+│   │   │   │   │       ├── cqwFYB0M3MakRbDoowITdRViAl8=
+│   │   │   │   │       ├── D8OOID4xv0kEF6tb7X7Bu8brxV4=
+│   │   │   │   │       ├── DeinEW07G9zQqGN4T+FucOESPfM=
+│   │   │   │   │       ├── DtfWEPPkVTkqhqVRPGyWpv4cD3s=
+│   │   │   │   │       ├── Dy753LfFUb4joY_xPNBoDOPebQ0=
+│   │   │   │   │       ├── Ebdc481NE6z3fAYdaZZm+WstM8E=
+│   │   │   │   │       ├── EumD8KNUHdPjBD6Kr0yTMQ9iTlk=
+│   │   │   │   │       ├── eWRG9jp+XNM6DG9ENYWvFVZ0LxM=
+│   │   │   │   │       ├── fC+OHqn9+ZjDZGSxv5CP0aBYMCA=
+│   │   │   │   │       ├── FgBIQ3y1QQ0nqAo6KDVRzlSk4HQ=
+│   │   │   │   │       ├── fxgN+sGc6huXoBj5z_jL3zrdszM=
+│   │   │   │   │       ├── Fz8tlCnsC6wjkRAHvep+OA0k4Ag=
+│   │   │   │   │       ├── GfwQuiBBZ_u0IwKXw9ovIpLwcog=
+│   │   │   │   │       ├── gONCjOiSSrhytpPIWNklceLBYfc=
+│   │   │   │   │       ├── gvqski5BX2ZAGQyPqmrgmaA6b2A=
+│   │   │   │   │       ├── Gy1ae27q2C1ClXQjp1NbZxQbwKI=
+│   │   │   │   │       ├── gYCtVBxTr5i3Mp_3gyq2h3WrTX4=
+│   │   │   │   │       ├── GZq_gPYtgDVei_9usF_xAWqea2g=
+│   │   │   │   │       ├── H9MKXGkVaIhZcl_XKs6jB4eQf+w=
+│   │   │   │   │       ├── HeMhpGSjgK04rpnZFHiusA2+TsA=
+│   │   │   │   │       ├── Hp8Df11xLF7D8ZRq51kfGMzq+eM=
+│   │   │   │   │       ├── I95MzNuVEtAxQhAbfwvizfGsn8M=
+│   │   │   │   │       ├── II3AbGsrY5Gp2wUu6Q8PPYVFG2o=
+│   │   │   │   │       ├── iImUnVjRWfb4GNANP0a4mLNR_AU=
+│   │   │   │   │       ├── iivkZYUHYkUL4995J9Muk3E+iiw=
+│   │   │   │   │       ├── JN+SfMkYQtXTGYiijzuqeYVvXLM=
+│   │   │   │   │       ├── j+qjhDdqyg3VFpHr6jnWfUhD7xc=
+│   │   │   │   │       ├── k51UzgCjeRMmPBDshyIcHSdVXcU=
+│   │   │   │   │       ├── +k5zNeiMrVBd0ClKXr1dFTYBe8E=
+│   │   │   │   │       ├── kjCfYUGUmLfu9a3rgDs4n5d4GnY=
+│   │   │   │   │       ├── kPeqlf68HoKkcySysZDEwsx06_8=
+│   │   │   │   │       ├── kPx5p+2vHGO_NX15mQGLph+mGUY=
+│   │   │   │   │       ├── kZDWjTHf98Kpuv91Fk+bhbc+kDU=
+│   │   │   │   │       ├── L24f3k_Wd6syNLiQsfutjjijTng=
+│   │   │   │   │       ├── L3HSPE3cc0CVcu91NM4T12guMP8=
+│   │   │   │   │       ├── LFWiJ_KMg52y7E0ikyGZ3WumyWY=
+│   │   │   │   │       ├── M6GWlo7C7N+JAdJRhUqAe6eZW5g=
+│   │   │   │   │       ├── MCKK_3_fyOB3V9CfrTfLpwQXiOk=
+│   │   │   │   │       ├── MYZ3dkQgCbWBukAtdG6pCeKKUuc=
+│   │   │   │   │       ├── N10lNHOL3AIVyuBu59nBfIgfz1g=
+│   │   │   │   │       ├── nB8Jlfg7TpTeD_lrRIf_xJJYcjs=
+│   │   │   │   │       ├── niQzWecO8QmGr11zHCBq6+Cfy3Q=
+│   │   │   │   │       ├── nN2qWk2ztqvP3BSXgQlpTXn9CLI=
+│   │   │   │   │       ├── o5zYD0JePSEUf7VSa2SmoTQchO8=
+│   │   │   │   │       ├── OP5fCdPRTlTiflfNMpgm6Z6+fpE=
+│   │   │   │   │       ├── PfZhcTtIzAb1Eo7Ik8BcqiHKDBc=
+│   │   │   │   │       ├── PHF1TLj6JP_CtFS90QMnM9bf0XU=
+│   │   │   │   │       ├── P+jmusbLKfudnhqRwhdU0dk3KcY=
+│   │   │   │   │       ├── PRP8liXEdQDtz0AJoM3uaZswb4U=
+│   │   │   │   │       ├── PxM_GORuZLO2tRsSMdFm9zbO9vc=
+│   │   │   │   │       ├── PZwr79Ss1mERMFXjuf4yEN1FjlE=
+│   │   │   │   │       ├── QDJnRX7MNi1j2YLU3kKRJMz2OQE=
+│   │   │   │   │       ├── qEjoK6nfuV6yBS2zRQjWwyexI3M=
+│   │   │   │   │       ├── qgdZWBzXORqo1f79UCTdL_43+Cs=
+│   │   │   │   │       ├── quNu7d1hfwdjJOy7H8H3v7oK1c4=
+│   │   │   │   │       ├── qxh61DCf4N_DxL44vV4Xh076V2I=
+│   │   │   │   │       ├── R4KQLeoh1O8y3oHuY239D_wnWSk=
+│   │   │   │   │       ├── rDqMz+dIyvM4cfZWteUWcldLrno=
+│   │   │   │   │       ├── reuQ564r+ripmESOgVZml0OsRG4=
+│   │   │   │   │       ├── Rf2Ne5hSIhW3tmw_HefRw8GC7bc=
+│   │   │   │   │       ├── RiL7twlKs72rsaJzbDqN5l4Fasg=
+│   │   │   │   │       ├── RQxdVv77n4qx+msnc1rkceANdcs=
+│   │   │   │   │       ├── RvXNdZrSFMuVu_tdVGxUHMSQFQ8=
+│   │   │   │   │       ├── S6QZ+Q9_ASVI+kNvvu1nsjMdbfs=
+│   │   │   │   │       ├── sLmSfxWBebXZvUuHnfhp1R__pFg=
+│   │   │   │   │       ├── sO4787lXIBNFn3A2BsRzg1VWgOc=
+│   │   │   │   │       ├── Sp5lNitALbphUBAt1Xy5nM2xzr8=
+│   │   │   │   │       ├── srD8FXGawIeBKYfGnnP8L6mL6r4=
+│   │   │   │   │       ├── SXIhTdz7AMqFs4p2wHHeo9lNdQk=
+│   │   │   │   │       ├── T0Z0DfgSbfjGu4KS6d6RokBx29I=
+│   │   │   │   │       ├── TaVtmR07kFocY7B3E0A+21ljyfY=
+│   │   │   │   │       ├── TeyZYeG56sBjOjJ4CfXNwdNci2o=
+│   │   │   │   │       ├── u5gzEm+mjvtQZrPEFlkmm9CUBFw=
+│   │   │   │   │       ├── UffeUhYhvD18o2J5jRzK03puDIE=
+│   │   │   │   │       ├── uILtcbUxIMSnsTx8qEQGDGbKbco=
+│   │   │   │   │       ├── VOxTAPvf8KQmMYB4yKiZG9nfZUo=
+│   │   │   │   │       ├── vrpL61KS84O+B3zyLmson9c6Lhs=
+│   │   │   │   │       ├── VShbMCcieBLeMJ925xmO6H4Gvtw=
+│   │   │   │   │       ├── vUCXjyUiyYN+9COGQ2K_5CoR+K8=
+│   │   │   │   │       ├── VxMhtj5GMGStjuGPiUncjpFjQb4=
+│   │   │   │   │       ├── Wv0IdNTtgy36ETC1lP4EHRsZo+I=
+│   │   │   │   │       ├── WvPYMl_S1xFaDZ9oE36WvcDYkwc=
+│   │   │   │   │       ├── X23tkJTRkefPKX06prPlQ_HmdJM=
+│   │   │   │   │       ├── xcQKG2m+F83OfDlDqVfX9PlNLUY=
+│   │   │   │   │       ├── XeRDBktVtJgk9CeaM5UtYxFH0pQ=
+│   │   │   │   │       ├── xoJZ43SULh2vqWH7nwNJ_7VKX9c=
+│   │   │   │   │       ├── Xy8YBh6XBIkg_iasaoKo6+UFgoI=
+│   │   │   │   │       ├── Y2IYLm9kZkQvbizV8s89SObr9FA=
+│   │   │   │   │       ├── ycIzTeercY6a5tlEPoPARAGpQys=
+│   │   │   │   │       ├── yL7btfwiPLZVJ8a1H2SrR4sN4oc=
+│   │   │   │   │       ├── z3NdRfSifFNdV7GEeG1S27Y+yxc=
+│   │   │   │   │       └── ZLAk6pRIWmC0Qd38jnt1d07v5u0=
+│   │   │   │   ├── mergeDebugAssets
+│   │   │   │   │   └── merger.xml
+│   │   │   │   ├── mergeDebugJniLibFolders
+│   │   │   │   │   └── merger.xml
+│   │   │   │   ├── mergeDebugShaders
+│   │   │   │   │   └── merger.xml
+│   │   │   │   ├── packageDebug
+│   │   │   │   │   └── tmp
+│   │   │   │   │       └── debug
+│   │   │   │   │           ├── dex-renamer-state.txt
+│   │   │   │   │           └── zip-cache
+│   │   │   │   │               ├── androidResources
+│   │   │   │   │               └── javaResources0
+│   │   │   │   └── processDebugResources
+│   │   │   │       └── resources-list-for-linked-resources-binary-format-debug.ap_.txt
+│   │   │   ├── javac
+│   │   │   │   └── debug
+│   │   │   │       └── compileDebugJavaWithJavac
+│   │   │   │           └── classes
+│   │   │   │               └── com
+│   │   │   │                   └── example
+│   │   │   │                       └── algertourist
+│   │   │   │                           ├── activities
+│   │   │   │                           │   └── LocationDetailActivity.class
+│   │   │   │                           ├── adapters
+│   │   │   │                           │   ├── DriverAdapter$DriverViewHolder.class
+│   │   │   │                           │   ├── DriverAdapter$OnDriverClickListener.class
+│   │   │   │                           │   ├── DriverAdapter.class
+│   │   │   │                           │   ├── LocationAdapter$LocationViewHolder.class
+│   │   │   │                           │   ├── LocationAdapter$OnLocationClickListener.class
+│   │   │   │                           │   └── LocationAdapter.class
+│   │   │   │                           ├── BuildConfig.class
+│   │   │   │                           ├── databinding
+│   │   │   │                           │   ├── ActivityLocationDetailBinding.class
+│   │   │   │                           │   ├── ActivityMainBinding.class
+│   │   │   │                           │   ├── FragmentDiscoverBinding.class
+│   │   │   │                           │   ├── FragmentMapBinding.class
+│   │   │   │                           │   ├── FragmentRideBinding.class
+│   │   │   │                           │   ├── ItemDriverCardBinding.class
+│   │   │   │                           │   └── ItemLocationCardBinding.class
+│   │   │   │                           ├── fragments
+│   │   │   │                           │   ├── DiscoverFragment$1.class
+│   │   │   │                           │   ├── DiscoverFragment.class
+│   │   │   │                           │   ├── MapFragment.class
+│   │   │   │                           │   ├── ProfileFragment.class
+│   │   │   │                           │   └── RideFragment.class
+│   │   │   │                           ├── MainActivity$1.class
+│   │   │   │                           ├── MainActivity.class
+│   │   │   │                           ├── models
+│   │   │   │                           │   ├── Driver.class
+│   │   │   │                           │   ├── Location$1.class
+│   │   │   │                           │   ├── Location.class
+│   │   │   │                           │   └── RideBooking.class
+│   │   │   │                           └── utils
+│   │   │   │                               └── DataLoader.class
+│   │   │   ├── linked_resources_binary_format
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugResources
+│   │   │   │           ├── linked-resources-binary-format-debug.ap_
+│   │   │   │           └── output-metadata.json
+│   │   │   ├── local_only_symbol_list
+│   │   │   │   └── debug
+│   │   │   │       └── parseDebugLocalResources
+│   │   │   │           └── R-def.txt
+│   │   │   ├── manifest_merge_blame_file
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugMainManifest
+│   │   │   │           └── manifest-merger-blame-debug-report.txt
+│   │   │   ├── merged_java_res
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugJavaResource
+│   │   │   │           └── base.jar
+│   │   │   ├── merged_jni_libs
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugJniLibFolders
+│   │   │   │           └── out
+│   │   │   ├── merged_manifest
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugMainManifest
+│   │   │   │           └── AndroidManifest.xml
+│   │   │   ├── merged_manifests
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugManifest
+│   │   │   │           ├── AndroidManifest.xml
+│   │   │   │           └── output-metadata.json
+│   │   │   ├── merged_res
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugResources
+│   │   │   │           ├── drawable_bottom_nav_color.xml.flat
+│   │   │   │           ├── drawable_driver_image_background.xml.flat
+│   │   │   │           ├── drawable_favorite_background.xml.flat
+│   │   │   │           ├── drawable_ic_destination.xml.flat
+│   │   │   │           ├── drawable_ic_discover.xml.flat
+│   │   │   │           ├── drawable_ic_driver_comfort_marker.xml.flat
+│   │   │   │           ├── drawable_ic_driver_comfort.xml.flat
+│   │   │   │           ├── drawable_ic_driver_premium.xml.flat
+│   │   │   │           ├── drawable_ic_driver_standard_marker.xml.flat
+│   │   │   │           ├── drawable_ic_driver_standard.xml.flat
+│   │   │   │           ├── drawable_ic_email.xml.flat
+│   │   │   │           ├── drawable_ic_favorite_filled.xml.flat
+│   │   │   │           ├── drawable_ic_favorite_outline.xml.flat
+│   │   │   │           ├── drawable_ic_hotel_marker.xml.flat
+│   │   │   │           ├── drawable_ic_launcher_background.xml.flat
+│   │   │   │           ├── drawable_ic_launcher_foreground.xml.flat
+│   │   │   │           ├── drawable_ic_location_marker.xml.flat
+│   │   │   │           ├── drawable_ic_map.xml.flat
+│   │   │   │           ├── drawable_ic_monument_marker.xml.flat
+│   │   │   │           ├── drawable_ic_museum_marker.xml.flat
+│   │   │   │           ├── drawable_ic_my_location.xml.flat
+│   │   │   │           ├── drawable_ic_park_marker.xml.flat
+│   │   │   │           ├── drawable_ic_phone.xml.flat
+│   │   │   │           ├── drawable_ic_pickup.xml.flat
+│   │   │   │           ├── drawable_ic_profile.xml.flat
+│   │   │   │           ├── drawable_ic_restaurant_marker.xml.flat
+│   │   │   │           ├── drawable_ic_ride.xml.flat
+│   │   │   │           ├── drawable_legend_driver.xml.flat
+│   │   │   │           ├── drawable_legend_location.xml.flat
+│   │   │   │           ├── drawable_map_controls_background.xml.flat
+│   │   │   │           ├── drawable_placeholder_location.xml.flat
+│   │   │   │           ├── drawable_rating_background.xml.flat
+│   │   │   │           ├── drawable_ride_type_background.xml.flat
+│   │   │   │           ├── drawable_search_background.xml.flat
+│   │   │   │           ├── font_inter_bold.ttf.flat
+│   │   │   │           ├── font_inter_medium.ttf.flat
+│   │   │   │           ├── font_inter_regular.ttf.flat
+│   │   │   │           ├── font_inter_semibold.ttf.flat
+│   │   │   │           ├── font_inter.xml.flat
+│   │   │   │           ├── layout_activity_location_detail.xml.flat
+│   │   │   │           ├── layout_activity_main.xml.flat
+│   │   │   │           ├── layout_fragment_discover.xml.flat
+│   │   │   │           ├── layout_fragment_map.xml.flat
+│   │   │   │           ├── layout_fragment_ride.xml.flat
+│   │   │   │           ├── layout_item_driver_card.xml.flat
+│   │   │   │           ├── layout_item_location_card.xml.flat
+│   │   │   │           ├── menu_bottom_navigation.xml.flat
+│   │   │   │           ├── mipmap-anydpi-v26_ic_launcher_round.xml.flat
+│   │   │   │           ├── mipmap-anydpi-v26_ic_launcher.xml.flat
+│   │   │   │           ├── mipmap-hdpi_ic_launcher_round.webp.flat
+│   │   │   │           ├── mipmap-hdpi_ic_launcher.webp.flat
+│   │   │   │           ├── mipmap-mdpi_ic_launcher_round.webp.flat
+│   │   │   │           ├── mipmap-mdpi_ic_launcher.webp.flat
+│   │   │   │           ├── mipmap-xhdpi_ic_launcher_round.webp.flat
+│   │   │   │           ├── mipmap-xhdpi_ic_launcher.webp.flat
+│   │   │   │           ├── mipmap-xxhdpi_ic_launcher_round.webp.flat
+│   │   │   │           ├── mipmap-xxhdpi_ic_launcher.webp.flat
+│   │   │   │           ├── mipmap-xxxhdpi_ic_launcher_round.webp.flat
+│   │   │   │           ├── mipmap-xxxhdpi_ic_launcher.webp.flat
+│   │   │   │           ├── values-af_values-af.arsc.flat
+│   │   │   │           ├── values-am_values-am.arsc.flat
+│   │   │   │           ├── values-ar_values-ar.arsc.flat
+│   │   │   │           ├── values-as_values-as.arsc.flat
+│   │   │   │           ├── values-az_values-az.arsc.flat
+│   │   │   │           ├── values-b+es+419_values-b+es+419.arsc.flat
+│   │   │   │           ├── values-be_values-be.arsc.flat
+│   │   │   │           ├── values-bg_values-bg.arsc.flat
+│   │   │   │           ├── values-bn_values-bn.arsc.flat
+│   │   │   │           ├── values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+│   │   │   │           ├── values-bs_values-bs.arsc.flat
+│   │   │   │           ├── values-ca_values-ca.arsc.flat
+│   │   │   │           ├── values-cs_values-cs.arsc.flat
+│   │   │   │           ├── values-da_values-da.arsc.flat
+│   │   │   │           ├── values-de_values-de.arsc.flat
+│   │   │   │           ├── values-el_values-el.arsc.flat
+│   │   │   │           ├── values-en-rAU_values-en-rAU.arsc.flat
+│   │   │   │           ├── values-en-rCA_values-en-rCA.arsc.flat
+│   │   │   │           ├── values-en-rGB_values-en-rGB.arsc.flat
+│   │   │   │           ├── values-en-rIN_values-en-rIN.arsc.flat
+│   │   │   │           ├── values-en-rXC_values-en-rXC.arsc.flat
+│   │   │   │           ├── values-es-rUS_values-es-rUS.arsc.flat
+│   │   │   │           ├── values-es_values-es.arsc.flat
+│   │   │   │           ├── values-et_values-et.arsc.flat
+│   │   │   │           ├── values-eu_values-eu.arsc.flat
+│   │   │   │           ├── values-fa_values-fa.arsc.flat
+│   │   │   │           ├── values-fi_values-fi.arsc.flat
+│   │   │   │           ├── values-fr-rCA_values-fr-rCA.arsc.flat
+│   │   │   │           ├── values-fr_values-fr.arsc.flat
+│   │   │   │           ├── values-gl_values-gl.arsc.flat
+│   │   │   │           ├── values-gu_values-gu.arsc.flat
+│   │   │   │           ├── values-h320dp-port-v13_values-h320dp-port-v13.arsc.flat
+│   │   │   │           ├── values-h360dp-land-v13_values-h360dp-land-v13.arsc.flat
+│   │   │   │           ├── values-h480dp-land-v13_values-h480dp-land-v13.arsc.flat
+│   │   │   │           ├── values-h550dp-port-v13_values-h550dp-port-v13.arsc.flat
+│   │   │   │           ├── values-h720dp-v13_values-h720dp-v13.arsc.flat
+│   │   │   │           ├── values-hdpi-v4_values-hdpi-v4.arsc.flat
+│   │   │   │           ├── values-hi_values-hi.arsc.flat
+│   │   │   │           ├── values-hr_values-hr.arsc.flat
+│   │   │   │           ├── values-hu_values-hu.arsc.flat
+│   │   │   │           ├── values-hy_values-hy.arsc.flat
+│   │   │   │           ├── values-in_values-in.arsc.flat
+│   │   │   │           ├── values-is_values-is.arsc.flat
+│   │   │   │           ├── values-it_values-it.arsc.flat
+│   │   │   │           ├── values-iw_values-iw.arsc.flat
+│   │   │   │           ├── values-ja_values-ja.arsc.flat
+│   │   │   │           ├── values-ka_values-ka.arsc.flat
+│   │   │   │           ├── values-kk_values-kk.arsc.flat
+│   │   │   │           ├── values-km_values-km.arsc.flat
+│   │   │   │           ├── values-kn_values-kn.arsc.flat
+│   │   │   │           ├── values-ko_values-ko.arsc.flat
+│   │   │   │           ├── values-ky_values-ky.arsc.flat
+│   │   │   │           ├── values-land_values-land.arsc.flat
+│   │   │   │           ├── values-large-v4_values-large-v4.arsc.flat
+│   │   │   │           ├── values-ldltr-v21_values-ldltr-v21.arsc.flat
+│   │   │   │           ├── values-ldrtl-v17_values-ldrtl-v17.arsc.flat
+│   │   │   │           ├── values-lo_values-lo.arsc.flat
+│   │   │   │           ├── values-lt_values-lt.arsc.flat
+│   │   │   │           ├── values-lv_values-lv.arsc.flat
+│   │   │   │           ├── values-mk_values-mk.arsc.flat
+│   │   │   │           ├── values-ml_values-ml.arsc.flat
+│   │   │   │           ├── values-mn_values-mn.arsc.flat
+│   │   │   │           ├── values-mr_values-mr.arsc.flat
+│   │   │   │           ├── values-ms_values-ms.arsc.flat
+│   │   │   │           ├── values-my_values-my.arsc.flat
+│   │   │   │           ├── values-nb_values-nb.arsc.flat
+│   │   │   │           ├── values-ne_values-ne.arsc.flat
+│   │   │   │           ├── values-night-v8_values-night-v8.arsc.flat
+│   │   │   │           ├── values-nl_values-nl.arsc.flat
+│   │   │   │           ├── values-or_values-or.arsc.flat
+│   │   │   │           ├── values-pa_values-pa.arsc.flat
+│   │   │   │           ├── values-pl_values-pl.arsc.flat
+│   │   │   │           ├── values-port_values-port.arsc.flat
+│   │   │   │           ├── values-pt-rBR_values-pt-rBR.arsc.flat
+│   │   │   │           ├── values-pt-rPT_values-pt-rPT.arsc.flat
+│   │   │   │           ├── values-pt_values-pt.arsc.flat
+│   │   │   │           ├── values-ro_values-ro.arsc.flat
+│   │   │   │           ├── values-ru_values-ru.arsc.flat
+│   │   │   │           ├── values-si_values-si.arsc.flat
+│   │   │   │           ├── values-sk_values-sk.arsc.flat
+│   │   │   │           ├── values-sl_values-sl.arsc.flat
+│   │   │   │           ├── values-small-v4_values-small-v4.arsc.flat
+│   │   │   │           ├── values-sq_values-sq.arsc.flat
+│   │   │   │           ├── values-sr_values-sr.arsc.flat
+│   │   │   │           ├── values-sv_values-sv.arsc.flat
+│   │   │   │           ├── values-sw600dp-v13_values-sw600dp-v13.arsc.flat
+│   │   │   │           ├── values-sw_values-sw.arsc.flat
+│   │   │   │           ├── values-ta_values-ta.arsc.flat
+│   │   │   │           ├── values-te_values-te.arsc.flat
+│   │   │   │           ├── values-th_values-th.arsc.flat
+│   │   │   │           ├── values-tl_values-tl.arsc.flat
+│   │   │   │           ├── values-tr_values-tr.arsc.flat
+│   │   │   │           ├── values-uk_values-uk.arsc.flat
+│   │   │   │           ├── values-ur_values-ur.arsc.flat
+│   │   │   │           ├── values-uz_values-uz.arsc.flat
+│   │   │   │           ├── values-v16_values-v16.arsc.flat
+│   │   │   │           ├── values-v17_values-v17.arsc.flat
+│   │   │   │           ├── values-v18_values-v18.arsc.flat
+│   │   │   │           ├── values-v21_values-v21.arsc.flat
+│   │   │   │           ├── values-v22_values-v22.arsc.flat
+│   │   │   │           ├── values-v23_values-v23.arsc.flat
+│   │   │   │           ├── values-v24_values-v24.arsc.flat
+│   │   │   │           ├── values-v25_values-v25.arsc.flat
+│   │   │   │           ├── values-v26_values-v26.arsc.flat
+│   │   │   │           ├── values-v28_values-v28.arsc.flat
+│   │   │   │           ├── values-v31_values-v31.arsc.flat
+│   │   │   │           ├── values-v34_values-v34.arsc.flat
+│   │   │   │           ├── values_values.arsc.flat
+│   │   │   │           ├── values-vi_values-vi.arsc.flat
+│   │   │   │           ├── values-w320dp-land-v13_values-w320dp-land-v13.arsc.flat
+│   │   │   │           ├── values-w360dp-port-v13_values-w360dp-port-v13.arsc.flat
+│   │   │   │           ├── values-w400dp-port-v13_values-w400dp-port-v13.arsc.flat
+│   │   │   │           ├── values-w600dp-land-v13_values-w600dp-land-v13.arsc.flat
+│   │   │   │           ├── values-watch-v20_values-watch-v20.arsc.flat
+│   │   │   │           ├── values-watch-v21_values-watch-v21.arsc.flat
+│   │   │   │           ├── values-xlarge-v4_values-xlarge-v4.arsc.flat
+│   │   │   │           ├── values-zh-rCN_values-zh-rCN.arsc.flat
+│   │   │   │           ├── values-zh-rHK_values-zh-rHK.arsc.flat
+│   │   │   │           ├── values-zh-rTW_values-zh-rTW.arsc.flat
+│   │   │   │           ├── values-zu_values-zu.arsc.flat
+│   │   │   │           ├── xml_backup_rules.xml.flat
+│   │   │   │           └── xml_data_extraction_rules.xml.flat
+│   │   │   ├── merged_res_blame_folder
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugResources
+│   │   │   │           └── out
+│   │   │   │               ├── multi-v2
+│   │   │   │               │   ├── mergeDebugResources.json
+│   │   │   │               │   ├── values-af.json
+│   │   │   │               │   ├── values-am.json
+│   │   │   │               │   ├── values-ar.json
+│   │   │   │               │   ├── values-as.json
+│   │   │   │               │   ├── values-az.json
+│   │   │   │               │   ├── values-be.json
+│   │   │   │               │   ├── values-b+es+419.json
+│   │   │   │               │   ├── values-bg.json
+│   │   │   │               │   ├── values-bn.json
+│   │   │   │               │   ├── values-bs.json
+│   │   │   │               │   ├── values-b+sr+Latn.json
+│   │   │   │               │   ├── values-ca.json
+│   │   │   │               │   ├── values-cs.json
+│   │   │   │               │   ├── values-da.json
+│   │   │   │               │   ├── values-de.json
+│   │   │   │               │   ├── values-el.json
+│   │   │   │               │   ├── values-en-rAU.json
+│   │   │   │               │   ├── values-en-rCA.json
+│   │   │   │               │   ├── values-en-rGB.json
+│   │   │   │               │   ├── values-en-rIN.json
+│   │   │   │               │   ├── values-en-rXC.json
+│   │   │   │               │   ├── values-es.json
+│   │   │   │               │   ├── values-es-rUS.json
+│   │   │   │               │   ├── values-et.json
+│   │   │   │               │   ├── values-eu.json
+│   │   │   │               │   ├── values-fa.json
+│   │   │   │               │   ├── values-fi.json
+│   │   │   │               │   ├── values-fr.json
+│   │   │   │               │   ├── values-fr-rCA.json
+│   │   │   │               │   ├── values-gl.json
+│   │   │   │               │   ├── values-gu.json
+│   │   │   │               │   ├── values-h320dp-port-v13.json
+│   │   │   │               │   ├── values-h360dp-land-v13.json
+│   │   │   │               │   ├── values-h480dp-land-v13.json
+│   │   │   │               │   ├── values-h550dp-port-v13.json
+│   │   │   │               │   ├── values-h720dp-v13.json
+│   │   │   │               │   ├── values-hdpi-v4.json
+│   │   │   │               │   ├── values-hi.json
+│   │   │   │               │   ├── values-hr.json
+│   │   │   │               │   ├── values-hu.json
+│   │   │   │               │   ├── values-hy.json
+│   │   │   │               │   ├── values-in.json
+│   │   │   │               │   ├── values-is.json
+│   │   │   │               │   ├── values-it.json
+│   │   │   │               │   ├── values-iw.json
+│   │   │   │               │   ├── values-ja.json
+│   │   │   │               │   ├── values.json
+│   │   │   │               │   ├── values-ka.json
+│   │   │   │               │   ├── values-kk.json
+│   │   │   │               │   ├── values-km.json
+│   │   │   │               │   ├── values-kn.json
+│   │   │   │               │   ├── values-ko.json
+│   │   │   │               │   ├── values-ky.json
+│   │   │   │               │   ├── values-land.json
+│   │   │   │               │   ├── values-large-v4.json
+│   │   │   │               │   ├── values-ldltr-v21.json
+│   │   │   │               │   ├── values-ldrtl-v17.json
+│   │   │   │               │   ├── values-lo.json
+│   │   │   │               │   ├── values-lt.json
+│   │   │   │               │   ├── values-lv.json
+│   │   │   │               │   ├── values-mk.json
+│   │   │   │               │   ├── values-ml.json
+│   │   │   │               │   ├── values-mn.json
+│   │   │   │               │   ├── values-mr.json
+│   │   │   │               │   ├── values-ms.json
+│   │   │   │               │   ├── values-my.json
+│   │   │   │               │   ├── values-nb.json
+│   │   │   │               │   ├── values-ne.json
+│   │   │   │               │   ├── values-night-v8.json
+│   │   │   │               │   ├── values-nl.json
+│   │   │   │               │   ├── values-or.json
+│   │   │   │               │   ├── values-pa.json
+│   │   │   │               │   ├── values-pl.json
+│   │   │   │               │   ├── values-port.json
+│   │   │   │               │   ├── values-pt.json
+│   │   │   │               │   ├── values-pt-rBR.json
+│   │   │   │               │   ├── values-pt-rPT.json
+│   │   │   │               │   ├── values-ro.json
+│   │   │   │               │   ├── values-ru.json
+│   │   │   │               │   ├── values-si.json
+│   │   │   │               │   ├── values-sk.json
+│   │   │   │               │   ├── values-sl.json
+│   │   │   │               │   ├── values-small-v4.json
+│   │   │   │               │   ├── values-sq.json
+│   │   │   │               │   ├── values-sr.json
+│   │   │   │               │   ├── values-sv.json
+│   │   │   │               │   ├── values-sw600dp-v13.json
+│   │   │   │               │   ├── values-sw.json
+│   │   │   │               │   ├── values-ta.json
+│   │   │   │               │   ├── values-te.json
+│   │   │   │               │   ├── values-th.json
+│   │   │   │               │   ├── values-tl.json
+│   │   │   │               │   ├── values-tr.json
+│   │   │   │               │   ├── values-uk.json
+│   │   │   │               │   ├── values-ur.json
+│   │   │   │               │   ├── values-uz.json
+│   │   │   │               │   ├── values-v16.json
+│   │   │   │               │   ├── values-v17.json
+│   │   │   │               │   ├── values-v18.json
+│   │   │   │               │   ├── values-v21.json
+│   │   │   │               │   ├── values-v22.json
+│   │   │   │               │   ├── values-v23.json
+│   │   │   │               │   ├── values-v24.json
+│   │   │   │               │   ├── values-v25.json
+│   │   │   │               │   ├── values-v26.json
+│   │   │   │               │   ├── values-v28.json
+│   │   │   │               │   ├── values-v31.json
+│   │   │   │               │   ├── values-v34.json
+│   │   │   │               │   ├── values-vi.json
+│   │   │   │               │   ├── values-w320dp-land-v13.json
+│   │   │   │               │   ├── values-w360dp-port-v13.json
+│   │   │   │               │   ├── values-w400dp-port-v13.json
+│   │   │   │               │   ├── values-w600dp-land-v13.json
+│   │   │   │               │   ├── values-watch-v20.json
+│   │   │   │               │   ├── values-watch-v21.json
+│   │   │   │               │   ├── values-xlarge-v4.json
+│   │   │   │               │   ├── values-zh-rCN.json
+│   │   │   │               │   ├── values-zh-rHK.json
+│   │   │   │               │   ├── values-zh-rTW.json
+│   │   │   │               │   └── values-zu.json
+│   │   │   │               └── single
+│   │   │   │                   ├── layout.json
+│   │   │   │                   └── mergeDebugResources.json
+│   │   │   ├── merged_shaders
+│   │   │   │   └── debug
+│   │   │   │       └── mergeDebugShaders
+│   │   │   │           └── out
+│   │   │   ├── mixed_scope_dex_archive
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── navigation_json
+│   │   │   │   └── debug
+│   │   │   │       └── extractDeepLinksDebug
+│   │   │   │           └── navigation.json
+│   │   │   ├── nested_resources_validation_report
+│   │   │   │   └── debug
+│   │   │   │       └── generateDebugResources
+│   │   │   │           └── nestedResourcesValidationReport.txt
+│   │   │   ├── packaged_manifests
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugManifestForPackage
+│   │   │   │           ├── AndroidManifest.xml
+│   │   │   │           └── output-metadata.json
+│   │   │   ├── packaged_res
+│   │   │   │   └── debug
+│   │   │   │       └── packageDebugResources
+│   │   │   │           ├── drawable
+│   │   │   │           │   ├── bottom_nav_color.xml
+│   │   │   │           │   ├── driver_image_background.xml
+│   │   │   │           │   ├── favorite_background.xml
+│   │   │   │           │   ├── ic_destination.xml
+│   │   │   │           │   ├── ic_discover.xml
+│   │   │   │           │   ├── ic_driver_comfort_marker.xml
+│   │   │   │           │   ├── ic_driver_comfort.xml
+│   │   │   │           │   ├── ic_driver_premium.xml
+│   │   │   │           │   ├── ic_driver_standard_marker.xml
+│   │   │   │           │   ├── ic_driver_standard.xml
+│   │   │   │           │   ├── ic_email.xml
+│   │   │   │           │   ├── ic_favorite_filled.xml
+│   │   │   │           │   ├── ic_favorite_outline.xml
+│   │   │   │           │   ├── ic_hotel_marker.xml
+│   │   │   │           │   ├── ic_launcher_background.xml
+│   │   │   │           │   ├── ic_launcher_foreground.xml
+│   │   │   │           │   ├── ic_location_marker.xml
+│   │   │   │           │   ├── ic_map.xml
+│   │   │   │           │   ├── ic_monument_marker.xml
+│   │   │   │           │   ├── ic_museum_marker.xml
+│   │   │   │           │   ├── ic_my_location.xml
+│   │   │   │           │   ├── ic_park_marker.xml
+│   │   │   │           │   ├── ic_phone.xml
+│   │   │   │           │   ├── ic_pickup.xml
+│   │   │   │           │   ├── ic_profile.xml
+│   │   │   │           │   ├── ic_restaurant_marker.xml
+│   │   │   │           │   ├── ic_ride.xml
+│   │   │   │           │   ├── legend_driver.xml
+│   │   │   │           │   ├── legend_location.xml
+│   │   │   │           │   ├── map_controls_background.xml
+│   │   │   │           │   ├── placeholder_location.xml
+│   │   │   │           │   ├── rating_background.xml
+│   │   │   │           │   ├── ride_type_background.xml
+│   │   │   │           │   └── search_background.xml
+│   │   │   │           ├── font
+│   │   │   │           │   ├── inter_bold.ttf
+│   │   │   │           │   ├── inter_medium.ttf
+│   │   │   │           │   ├── inter_regular.ttf
+│   │   │   │           │   ├── inter_semibold.ttf
+│   │   │   │           │   └── inter.xml
+│   │   │   │           ├── layout
+│   │   │   │           │   ├── activity_location_detail.xml
+│   │   │   │           │   ├── activity_main.xml
+│   │   │   │           │   ├── fragment_discover.xml
+│   │   │   │           │   ├── fragment_map.xml
+│   │   │   │           │   ├── fragment_ride.xml
+│   │   │   │           │   ├── item_driver_card.xml
+│   │   │   │           │   └── item_location_card.xml
+│   │   │   │           ├── menu
+│   │   │   │           │   └── bottom_navigation.xml
+│   │   │   │           ├── mipmap-anydpi-v26
+│   │   │   │           │   ├── ic_launcher_round.xml
+│   │   │   │           │   └── ic_launcher.xml
+│   │   │   │           ├── mipmap-hdpi-v4
+│   │   │   │           │   ├── ic_launcher_round.webp
+│   │   │   │           │   └── ic_launcher.webp
+│   │   │   │           ├── mipmap-mdpi-v4
+│   │   │   │           │   ├── ic_launcher_round.webp
+│   │   │   │           │   └── ic_launcher.webp
+│   │   │   │           ├── mipmap-xhdpi-v4
+│   │   │   │           │   ├── ic_launcher_round.webp
+│   │   │   │           │   └── ic_launcher.webp
+│   │   │   │           ├── mipmap-xxhdpi-v4
+│   │   │   │           │   ├── ic_launcher_round.webp
+│   │   │   │           │   └── ic_launcher.webp
+│   │   │   │           ├── mipmap-xxxhdpi-v4
+│   │   │   │           │   ├── ic_launcher_round.webp
+│   │   │   │           │   └── ic_launcher.webp
+│   │   │   │           ├── values
+│   │   │   │           │   └── values.xml
+│   │   │   │           ├── values-night-v8
+│   │   │   │           │   └── values-night-v8.xml
+│   │   │   │           └── xml
+│   │   │   │               ├── backup_rules.xml
+│   │   │   │               └── data_extraction_rules.xml
+│   │   │   ├── project_dex_archive
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   │               ├── com
+│   │   │   │               │   └── example
+│   │   │   │               │       └── algertourist
+│   │   │   │               │           ├── activities
+│   │   │   │               │           │   └── LocationDetailActivity.dex
+│   │   │   │               │           ├── adapters
+│   │   │   │               │           │   ├── DriverAdapter$DriverViewHolder.dex
+│   │   │   │               │           │   ├── DriverAdapter$OnDriverClickListener.dex
+│   │   │   │               │           │   ├── DriverAdapter.dex
+│   │   │   │               │           │   ├── LocationAdapter$LocationViewHolder.dex
+│   │   │   │               │           │   ├── LocationAdapter$OnLocationClickListener.dex
+│   │   │   │               │           │   └── LocationAdapter.dex
+│   │   │   │               │           ├── BuildConfig.dex
+│   │   │   │               │           ├── databinding
+│   │   │   │               │           │   ├── ActivityLocationDetailBinding.dex
+│   │   │   │               │           │   ├── ActivityMainBinding.dex
+│   │   │   │               │           │   ├── FragmentDiscoverBinding.dex
+│   │   │   │               │           │   ├── FragmentMapBinding.dex
+│   │   │   │               │           │   ├── FragmentRideBinding.dex
+│   │   │   │               │           │   ├── ItemDriverCardBinding.dex
+│   │   │   │               │           │   └── ItemLocationCardBinding.dex
+│   │   │   │               │           ├── fragments
+│   │   │   │               │           │   ├── DiscoverFragment$1.dex
+│   │   │   │               │           │   ├── DiscoverFragment.dex
+│   │   │   │               │           │   ├── MapFragment.dex
+│   │   │   │               │           │   ├── ProfileFragment.dex
+│   │   │   │               │           │   └── RideFragment.dex
+│   │   │   │               │           ├── MainActivity$1.dex
+│   │   │   │               │           ├── MainActivity.dex
+│   │   │   │               │           ├── models
+│   │   │   │               │           │   ├── Driver.dex
+│   │   │   │               │           │   ├── Location$1.dex
+│   │   │   │               │           │   ├── Location.dex
+│   │   │   │               │           │   └── RideBooking.dex
+│   │   │   │               │           └── utils
+│   │   │   │               │               └── DataLoader.dex
+│   │   │   │               ├── d8b94433d934aa47e2e377dcf8dd16dc35f6292809e2e6ae1051bdebb11d64c2_0.jar
+│   │   │   │               └── d8b94433d934aa47e2e377dcf8dd16dc35f6292809e2e6ae1051bdebb11d64c2_1.jar
+│   │   │   ├── runtime_symbol_list
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugResources
+│   │   │   │           └── R.txt
+│   │   │   ├── signing_config_versions
+│   │   │   │   └── debug
+│   │   │   │       └── writeDebugSigningConfigVersions
+│   │   │   │           └── signing-config-versions.json
+│   │   │   ├── source_set_path_map
+│   │   │   │   └── debug
+│   │   │   │       └── mapDebugSourceSetPaths
+│   │   │   │           └── file-map.txt
+│   │   │   ├── stable_resource_ids_file
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugResources
+│   │   │   │           └── stableIds.txt
+│   │   │   ├── sub_project_dex_archive
+│   │   │   │   └── debug
+│   │   │   │       └── dexBuilderDebug
+│   │   │   │           └── out
+│   │   │   ├── symbol_list_with_package_name
+│   │   │   │   └── debug
+│   │   │   │       └── processDebugResources
+│   │   │   │           └── package-aware-r.txt
+│   │   │   └── validate_signing_config
+│   │   │       └── debug
+│   │   │           └── validateSigningDebug
+│   │   ├── outputs
+│   │   │   └── logs
+│   │   │       └── manifest-merger-debug-report.txt
+│   │   └── tmp
+│   │       └── compileDebugJavaWithJavac
+│   │           ├── compileTransaction
+│   │           │   ├── backup-dir
+│   │           │   └── stash-dir
+│   │           │       ├── DiscoverFragment$1.class.uniqueId2
+│   │           │       ├── DiscoverFragment.class.uniqueId1
+│   │           │       ├── MainActivity$1.class.uniqueId3
+│   │           │       └── MainActivity.class.uniqueId0
+│   │           └── previous-compilation-data.bin
+│   ├── build.gradle.kts
+│   ├── .gitignore
+│   ├── proguard-rules.pro
+│   └── src
+│       ├── androidTest
+│       │   └── java
+│       │       └── com
+│       │           └── example
+│       │               └── algertourist
+│       │                   └── ExampleInstrumentedTest.java
+│       ├── main
+│       │   ├── AndroidManifest.xml
+│       │   ├── assets
+│       │   │   └── images
+│       │   ├── java
+│       │   │   └── com
+│       │   │       └── example
+│       │   │           └── algertourist
+│       │   │               ├── activities
+│       │   │               │   └── LocationDetailActivity.java
+│       │   │               ├── adapters
+│       │   │               │   ├── DriverAdapter.java
+│       │   │               │   └── LocationAdapter.java
+│       │   │               ├── fragments
+│       │   │               │   ├── DiscoverFragment.java
+│       │   │               │   ├── MapFragment.java
+│       │   │               │   ├── ProfileFragment.java
+│       │   │               │   └── RideFragment.java
+│       │   │               ├── MainActivity.java
+│       │   │               ├── models
+│       │   │               │   ├── Driver.java
+│       │   │               │   ├── Location.java
+│       │   │               │   └── RideBooking.java
+│       │   │               └── utils
+│       │   │                   └── DataLoader.java
+│       │   └── res
+│       │       ├── drawable
+│       │       │   ├── bottom_nav_color.xml
+│       │       │   ├── driver_image_background.xml
+│       │       │   ├── favorite_background.xml
+│       │       │   ├── ic_destination.xml
+│       │       │   ├── ic_discover.xml
+│       │       │   ├── ic_driver_comfort_marker.xml
+│       │       │   ├── ic_driver_comfort.xml
+│       │       │   ├── ic_driver_premium.xml
+│       │       │   ├── ic_driver_standard_marker.xml
+│       │       │   ├── ic_driver_standard.xml
+│       │       │   ├── ic_email.xml
+│       │       │   ├── ic_favorite_filled.xml
+│       │       │   ├── ic_favorite_outline.xml
+│       │       │   ├── ic_hotel_marker.xml
+│       │       │   ├── ic_launcher_background.xml
+│       │       │   ├── ic_launcher_foreground.xml
+│       │       │   ├── ic_location_marker.xml
+│       │       │   ├── ic_map.xml
+│       │       │   ├── ic_monument_marker.xml
+│       │       │   ├── ic_museum_marker.xml
+│       │       │   ├── ic_my_location.xml
+│       │       │   ├── ic_park_marker.xml
+│       │       │   ├── ic_phone.xml
+│       │       │   ├── ic_pickup.xml
+│       │       │   ├── ic_profile.xml
+│       │       │   ├── ic_restaurant_marker.xml
+│       │       │   ├── ic_ride.xml
+│       │       │   ├── legend_driver.xml
+│       │       │   ├── legend_location.xml
+│       │       │   ├── map_controls_background.xml
+│       │       │   ├── placeholder_location.xml
+│       │       │   ├── rating_background.xml
+│       │       │   ├── ride_type_background.xml
+│       │       │   └── search_background.xml
+│       │       ├── font
+│       │       │   ├── inter_bold.ttf
+│       │       │   ├── inter_medium.ttf
+│       │       │   ├── inter_regular.ttf
+│       │       │   ├── inter_semibold.ttf
+│       │       │   └── inter.xml
+│       │       ├── layout
+│       │       │   ├── activity_location_detail.xml
+│       │       │   ├── activity_main.xml
+│       │       │   ├── fragment_discover.xml
+│       │       │   ├── fragment_map.xml
+│       │       │   ├── fragment_ride.xml
+│       │       │   ├── item_driver_card.xml
+│       │       │   └── item_location_card.xml
+│       │       ├── menu
+│       │       │   └── bottom_navigation.xml
+│       │       ├── mipmap-anydpi-v26
+│       │       │   ├── ic_launcher_round.xml
+│       │       │   └── ic_launcher.xml
+│       │       ├── mipmap-hdpi
+│       │       │   ├── ic_launcher_round.webp
+│       │       │   └── ic_launcher.webp
+│       │       ├── mipmap-mdpi
+│       │       │   ├── ic_launcher_round.webp
+│       │       │   └── ic_launcher.webp
+│       │       ├── mipmap-xhdpi
+│       │       │   ├── ic_launcher_round.webp
+│       │       │   └── ic_launcher.webp
+│       │       ├── mipmap-xxhdpi
+│       │       │   ├── ic_launcher_round.webp
+│       │       │   └── ic_launcher.webp
+│       │       ├── mipmap-xxxhdpi
+│       │       │   ├── ic_launcher_round.webp
+│       │       │   └── ic_launcher.webp
+│       │       ├── values
+│       │       │   ├── colors.xml
+│       │       │   ├── strings.xml
+│       │       │   └── themes.xml
+│       │       ├── values-night
+│       │       │   └── themes.xml
+│       │       └── xml
+│       │           ├── backup_rules.xml
+│       │           └── data_extraction_rules.xml
+│       └── test
+│           └── java
+│               └── com
+│                   └── example
+│                       └── algertourist
+│                           └── ExampleUnitTest.java
+├── build
+│   └── reports
+│       └── problems
+│           └── problems-report.html
+├── build.gradle.kts
+├── .gitignore
+├── .gradle
+│   ├── 8.13
+│   │   ├── checksums
+│   │   │   ├── checksums.lock
+│   │   │   ├── md5-checksums.bin
+│   │   │   └── sha1-checksums.bin
+│   │   ├── executionHistory
+│   │   │   ├── executionHistory.bin
+│   │   │   └── executionHistory.lock
+│   │   ├── expanded
+│   │   ├── fileChanges
+│   │   │   └── last-build.bin
+│   │   ├── fileHashes
+│   │   │   ├── fileHashes.bin
+│   │   │   ├── fileHashes.lock
+│   │   │   └── resourceHashesCache.bin
+│   │   ├── gc.properties
+│   │   └── vcsMetadata
+│   ├── buildOutputCleanup
+│   │   ├── buildOutputCleanup.lock
+│   │   ├── cache.properties
+│   │   └── outputFiles.bin
+│   ├── config.properties
+│   ├── file-system.probe
+│   └── vcs-1
+│       └── gc.properties
+├── gradle
+│   ├── libs.versions.toml
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── .idea
+│   ├── AlgerTourist.iml
+│   ├── AndroidProjectSystem.xml
+│   ├── caches
+│   │   └── deviceStreaming.xml
+│   ├── compiler.xml
+│   ├── deploymentTargetSelector.xml
+│   ├── .gitignore
+│   ├── gradle.xml
+│   ├── migrations.xml
+│   ├── misc.xml
+│   ├── .name
+│   ├── runConfigurations.xml
+│   └── workspace.xml
+├── local.properties
+├── settings.gradle.kts
+└── Structure.txt
+
+357 directories, 754 files

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Material 3 role-based palette (Light) -->
+    <color name="primary">#26A69A</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#B9EFE6</color>
+    <color name="on_primary_container">#063A33</color>
+
+    <color name="secondary">#4E6E5D</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#D1E5DB</color>
+    <color name="on_secondary_container">#113328</color>
+
+    <color name="tertiary">#2D7DE0</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#D3E6FF</color>
+    <color name="on_tertiary_container">#0A2B4D</color>
+
+    <!-- Modern dark theme background -->
+    <color name="background">#1A1C1E</color>
+    <color name="on_background">#EAEAEA</color>
+    <color name="surface">#2C2C2E</color>
+    <color name="on_surface">#EAEAEA</color>
+    <color name="surface_variant">#1F1F1F</color>
+    <color name="on_surface_variant">#9E9E9E</color>
+    <color name="outline">#737876</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error_container">#410002</color>
+
+    <!-- Legacy/common names kept for compatibility -->
+    <color name="card_background">#2C2C2E</color>
+    <color name="divider">#3A3A3C</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Gradient colors for modern appeal -->
+    <color name="primary_gradient_start">#26A69A</color>
+    <color name="primary_gradient_end">#00C8B5</color>
+    <color name="primary_dark">#1E8A7A</color>
+    
+    <!-- Additional modern colors -->
+    <color name="info">#FF2196F3</color>
+    <color name="warning">#FFFFC107</color>
+    <color name="success">#FF4CAF50</color>
+    
+    <!-- Light theme variants for day mode -->
+    <color name="background_light">#FCFCFC</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">#1B1B1F</color>
+    <color name="card_background_light">#FFFFFF</color>
+</resources>
